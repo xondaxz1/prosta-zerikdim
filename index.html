@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ariza sayti</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:white;
+text-align:center;
+margin:0;
+padding:20px;
+}
+
+.container{
+max-width:400px;
+margin:auto;
+}
+
+button{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+font-size:18px;
+border-radius:8px;
+background:#5cff8d;
+color:black;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:1px solid black;
+border-radius:6px;
+font-size:16px;
+}
+
+.hidden{
+display:none;
+}
+
+.title{
+font-size:24px;
+margin-bottom:15px;
+}
+
+.success{
+font-size:28px;
+font-weight:bold;
+color:black;
+margin-top:50px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div id="lang">
+<button onclick="showUz()">O'zbekcha</button>
+<button onclick="showRu()">Русский</button>
+</div>
+
+<div id="uz" class="hidden">
+<div class="title">Ariza</div>
+<input type="number" placeholder="Siz xohlayotgan miqdor">
+<input type="text" placeholder="Karta raqami">
+<button onclick="sendUz()">Yuborish</button>
+</div>
+
+<div id="ru" class="hidden">
+<div class="title">Заявка</div>
+<input type="number" placeholder="Желаемая сумма">
+<input type="text" placeholder="Номер карты">
+<button onclick="sendRu()">Отправить</button>
+</div>
+
+<div id="successUz" class="hidden success">
+ARIZANGIZ QABUL QILINDI
+</div>
+
+<div id="successRu" class="hidden success">
+ВАША ЗАЯВКА ПРИНЯТА
+</div>
+
+</div>
+
+<script>
+
+function showUz(){
+document.getElementById("lang").style.display="none";
+document.getElementById("uz").style.display="block";
+}
+
+function showRu(){
+document.getElementById("lang").style.display="none";
+document.getElementById("ru").style.display="block";
+}
+
+function sendUz(){
+document.getElementById("uz").style.display="none";
+document.getElementById("successUz").style.display="block";
+}
+
+function sendRu(){
+document.getElementById("ru").style.display="none";
+document.getElementById("successRu").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
